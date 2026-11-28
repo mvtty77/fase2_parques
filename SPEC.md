@@ -4,7 +4,7 @@ Fuente normativa: `docs/enunciado_oficial.pdf`. Ante una contradicción, prevale
 
 ## Alcance
 
-Implementar el modelo corregido de Fase 1 en MySQL 8, poblarlo, resolver R1-R12 (6 vistas y 6 procedimientos) y construir un PMV Streamlit integrado con 4 funcionalidades, ejecutado en GitHub Codespaces (MySQL 8 + Streamlit, sin Docker Compose) y en un PC con MySQL Workbench.
+Implementar el modelo corregido de Fase 1 en MySQL 8, poblarlo, resolver R1-R12 (6 vistas y 6 procedimientos) y construir un PMV Streamlit integrado con 4 funcionalidades, desplegado con Docker Compose (servicios db y app). Para desarrollo también puede ejecutarse en GitHub Codespaces o en un PC con MySQL Workbench.
 
 ## Modelo
 
