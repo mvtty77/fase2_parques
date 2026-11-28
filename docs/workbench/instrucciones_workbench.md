@@ -1,6 +1,6 @@
-# Etapa 2 · MySQL Workbench en el PC (modelo relacional y capturas)
+# MySQL Workbench en el PC
 
-El Codespace sirve para trabajar desde GitHub. Las capturas **oficiales** del PDF (modelo relacional, sección 5, y R1–R12, sección 7) se toman en **MySQL Workbench** en un PC. Todo lo necesario ya está en este repositorio.
+Cómo crear la base y reproducir las capturas del informe (secciones 5, 6 y 7) en **MySQL Workbench**. Todo lo necesario está en este repositorio.
 
 ## 1. Instalar (una vez)
 
@@ -19,28 +19,23 @@ En GitHub: botón verde **Code → Download ZIP** y descomprimir (por ejemplo en
 3. En el panel *Schemas* pulsar el botón de refrescar: debe aparecer **parques_db** con 24 tablas, 6 vistas y 6 procedimientos (*Stored Procedures*).
 4. (Solo si va a correr la app en el PC) abrir y ejecutar `sql/07_usuario_app_local.sql`: crea el usuario `parques_app` con la contraseña de `.env.example`.
 
-## 4. Modelo relacional (diagrama EER)
+## 4. Modelo relacional
 
-1. `Database > Reverse Engineer…` → conexión local → `Next`.
-2. Marcar el esquema **parques_db** → `Next` hasta *Select Objects*: dejar marcadas las tablas (24). Las vistas y rutinas se pueden desmarcar para que el diagrama sea legible.
-3. `Execute` → `Finish`. Ordenar con `Arrange > Auto-Layout` y ajustar a mano por zonas (personas/cuentas · territorio · excursiones · recursos · proyectos).
-4. Guardar: `File > Save Model As…` → `docs/workbench/modelo_parques.mwb`.
-5. Exportar: `File > Export > Export as PNG…` → `docs/workbench/modelo_relacional_final.png`.
+El diagrama del informe (`docs/workbench/modelo_relacional_fase2.png`) se generó desde `sql/01_estructura.sql` y se verificó contra la base en Workbench: 24 tablas y 28 claves foráneas. En versiones de Workbench que incluyen `Database > Reverse Engineer…`, el mismo diagrama se obtiene marcando el esquema **parques_db** y sus 24 tablas.
 
 ## 5. Capturas R1–R12
 
 1. Doble clic en **parques_db** (queda en negrita).
 2. Abrir `sql/06_requerimientos_R1_R12.sql`: tiene una sentencia por requerimiento, en orden.
-3. Cursor sobre la sentencia → **Ctrl+Enter** (ejecuta solo esa) → captura con **Windows+Shift+S** donde se vean la sentencia y la grilla *Result Grid*.
-4. Guardar como `docs/evidencias/wb_R01.png` … `wb_R12.png`.
-5. Comparar con `docs/evidencias/salidas_referencia_R1_R12.md`: deben coincidir.
+3. Cursor sobre la sentencia → **Ctrl+Enter** (ejecuta solo esa). La sentencia y la grilla *Result Grid* son lo que aparece en las capturas del informe.
+4. Los resultados coinciden con `docs/evidencias/salidas_referencia_R1_R12.md`.
 
-Capturas adicionales de la sección 6 del informe, desde `sql/05_pruebas.sql`:
+Capturas de la sección 6 del informe, desde `sql/05_pruebas.sql`:
 
-| Captura | Qué ejecutar | Archivo |
-|---|---|---|
-| Conteo por tabla | Bloque A, primer `SELECT` | `wb_conteos.png` |
-| Restricciones activas | Bloque B, pruebas B1 y B3 (deben dar error; se ve en *Output*) | `wb_prueba_B1.png`, `wb_prueba_B3.png` |
+| Captura | Qué ejecutar |
+|---|---|
+| Conteo por tabla | Bloque A, primer `SELECT` |
+| Restricciones activas | Bloque B, pruebas B1, B3 y B4 (deben dar error; se ve en *Output*) |
 
 ## 6. Correr la aplicación en el PC (opcional)
 
@@ -54,7 +49,7 @@ pip install -r requirements.txt
 streamlit run app/main.py
 ```
 
-La app lee `.env` sola. Si en el paso 3.4 no creó `parques_app`, edite `.env` y ponga `DB_USER=root` y su contraseña de root.
+La app lee `.env` sola. Si en el paso 3.4 no se creó `parques_app`, edite `.env` y ponga `DB_USER=root` y su contraseña de root.
 
 ## Errores típicos
 

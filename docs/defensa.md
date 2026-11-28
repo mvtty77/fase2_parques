@@ -6,12 +6,12 @@ Presentación: *Presentación Fase 2* (entregada en Canvas). Todos los integrant
 |---|---|---|---|
 | 0:00 | Portada y alcance | Francisca | Caso, equipo, stack |
 | 0:45 | MERE corregido | Carlos | Las 8 correcciones; énfasis en EJERCE_EN (R8) y especializaciones |
-| 1:45 | Modelo relacional en Workbench | Gaspar | 24 tablas, claves compuestas, FK compuesta de EVALUACION, triggers |
+| 1:45 | Modelo relacional | Gaspar | 24 tablas, claves compuestas, FK compuesta de EVALUACION, triggers |
 | 2:45 | Poblamiento | Esteban | Faker con semilla, conteos frente a los rangos del PDF, validaciones |
 | 3:30 | Vistas R2, R3, R5, R6, R7, R8 | Matias y Francisca | Una salida en Workbench; JOIN sin duplicar y HAVING |
 | 4:45 | Procedimientos R1, R4, R9, R10, R11, R12 | Carlos y Esteban | CALL en vivo de R9 (subconsulta correlacionada) |
 | 6:00 | PMV en vivo (Codespace o PC) | Matias → Gaspar → Esteban → Francisca | Inscripción (y rechazo por duplicado), CRUD con desactivación lógica, login con dos roles, dashboard |
-| 8:30 | Despliegue | Matias | Codespace abierto: MySQL encendido, `bash scripts/reconstruir_base.sh` y puerto 8501 |
+| 8:30 | Despliegue | Matias | `docker compose up -d --build`: servicios db y app, puerto 8501 |
 | 9:00 | Responsabilidades, IA y conclusiones | Todos | Matriz, bitácoras, validación de OpenCode, una conclusión por persona |
 
 ## Preguntas probables (practicar la respuesta en voz alta)
@@ -29,7 +29,7 @@ Presentación: *Presentación Fase 2* (entregada en Canvas). Todos los integrant
 
 ## Checklist del día
 
-- [ ] Codespace abierto y app funcionando el día anterior; Workbench del PC con `parques_db` cargada como respaldo.
-- [ ] Workbench conectado a `127.0.0.1:3307` con `05_pruebas.sql` abierto.
-- [ ] Usuarios `admin`, `operador` y `analista` probados.
-- [ ] Una excursión futura con cupo y otra llena identificadas para la demostración.
+- Codespace abierto y app funcionando el día anterior; Workbench del PC con `parques_db` cargada como respaldo.
+- Workbench conectado a `127.0.0.1:3307` con `05_pruebas.sql` abierto.
+- Usuarios `admin`, `operador` y `analista` probados.
+- Una excursión futura con cupo y otra llena identificadas para la demostración.
