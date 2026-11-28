@@ -1,6 +1,6 @@
 # Matriz de responsabilidades · Grupo 1 · Caso 1
 
-Cada entregable tiene un responsable principal. La columna «Colabora» registra solo el apoyo que consta en las bitácoras individuales (documento *Bitácoras individuales · Fase 2*). Es la misma matriz de la sección 10 del informe.
+Cada entregable tiene un responsable principal. La columna «Colabora» registra solo el apoyo que consta en las bitácoras individuales (`equipo/Bitacoras_Fase2.docx`). Es la misma matriz de la sección 10 del informe.
 
 | Etapa / actividad | Responsable principal | Colabora | Evidencia en el repositorio |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Cada entregable tiene un responsable principal. La columna «Colabora» registra
 | Repositorio y entorno Codespace | Matias Lagos | — | `.devcontainer/` |
 | Integración, script integral y pruebas (pytest) | Carlos Vasconcellos | Esteban Gonzales (`sql/00_integral.sql`) | `tests/test_negocio.py`, `sql/00_integral.sql` |
 | Docker y despliegue | Matias Lagos | Gaspar Galaz (puerto 3307, README) | `Dockerfile`, `docker-compose.yml`, `README.md` |
-| Informe y evidencias | Francisca Perez | Matias Lagos (capturas), Esteban Gonzales (interpretaciones R10–R12) | Informe Fase 2, `docs/evidencias/` |
+| Informe y evidencias | Francisca Perez | Matias Lagos (capturas), Esteban Gonzales (interpretaciones R10–R12) | `docs/Informe_Fase2.docx`, `docs/evidencias/` |
 | Presentación y defensa | Francisca Perez | Todos | Presentación Fase 2, `docs/defensa.md` |
 
 ## Resumen por integrante

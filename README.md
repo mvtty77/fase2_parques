@@ -133,8 +133,8 @@ sql/06_requerimientos_R1_R12.sql  Una sentencia por requerimiento (capturas Work
 sql/07_usuario_app_local.sql      Usuario de la app para el PC (Workbench)
 scripts/                generar_datos.py (Faker), construir_integral.py y scripts .sh del Codespace
 tests/                  13 pruebas pytest
-docs/                   mere/, workbench/, evidencias/, fase1/, defensa.md, uso_ia_validacion.md
-equipo/                 matriz_responsabilidades.md
+docs/                   Informe_Fase2.docx, mere/, workbench/, evidencias/, fase1/, defensa.md, uso_ia_validacion.md
+equipo/                 matriz_responsabilidades.md, Bitacoras_Fase2.docx
 deploy/render/          Imagen única para una demo en línea (opcional; el despliegue del proyecto es docker-compose.yml)
 ```
 
@@ -142,8 +142,8 @@ deploy/render/          Imagen única para una demo en línea (opcional; el desp
 
 | Entregable | Archivo |
 |---|---|
-| Informe final | Documento Word *Informe Fase 2* (entregado en Canvas) |
-| Bitácoras individuales | Documento Word *Bitácoras individuales · Fase 2* (entregado en Canvas) |
+| Informe final | `docs/Informe_Fase2.docx` |
+| Bitácoras individuales | `equipo/Bitacoras_Fase2.docx` |
 | Matriz de responsabilidades | `equipo/matriz_responsabilidades.md` (igual a la sección 10 del informe) |
 | Script integral SQL | `sql/00_integral.sql` |
 | Script de generación de datos | `scripts/generar_datos.py` (+ `sql/02_datos.sql`) |
