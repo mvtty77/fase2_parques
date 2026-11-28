@@ -133,20 +133,23 @@ sql/06_requerimientos_R1_R12.sql  Una sentencia por requerimiento (capturas Work
 sql/07_usuario_app_local.sql      Usuario de la app para el PC (Workbench)
 scripts/                generar_datos.py (Faker), construir_integral.py y scripts .sh del Codespace
 tests/                  13 pruebas pytest
-docs/                   informe_final.md, mere/, workbench/, evidencias/, fase1/, defensa.md, uso_ia_validacion.md
-equipo/                 matriz_responsabilidades.md, bitacoras/
+docs/                   mere/, workbench/, evidencias/, fase1/, defensa.md, uso_ia_validacion.md
+equipo/                 matriz_responsabilidades.md
+deploy/render/          Imagen única para una demo en línea (opcional; el despliegue del proyecto es docker-compose.yml)
 ```
 
 ## Entregables de Canvas
 
 | Entregable | Archivo |
 |---|---|
-| Informe final | `docs/informe_final.md` (completar los PENDIENTE y exportar a Word/PDF) |
+| Informe final | Documento Word *Informe Fase 2* (entregado en Canvas) |
+| Bitácoras individuales | Documento Word *Bitácoras individuales · Fase 2* (entregado en Canvas) |
+| Matriz de responsabilidades | `equipo/matriz_responsabilidades.md` (igual a la sección 10 del informe) |
 | Script integral SQL | `sql/00_integral.sql` |
 | Script de generación de datos | `scripts/generar_datos.py` (+ `sql/02_datos.sql`) |
 | Código fuente PMV | `app/`, `requirements.txt`, `.streamlit/` |
 | Docker | `Dockerfile`, `docker-compose.yml`, `.env.example` |
-| Documento disertación | `[PENDIENTE]` diapositivas según `docs/defensa.md` |
+| Documento disertación | Presentación Fase 2 (entregada en Canvas); guion en `docs/defensa.md` |
 
 ## Problemas frecuentes
 
@@ -160,4 +163,4 @@ equipo/                 matriz_responsabilidades.md, bitacoras/
 
 ## Uso de IA
 
-Se uso un asistente de IA (Claude, de Anthropic) para generar el **borrador inicial** del codigo y la documentacion. El equipo revisa, ejecuta, valida y completa ese borrador. Detalle en [docs/uso_ia_validacion.md](docs/uso_ia_validacion.md).
+Se usó un asistente de IA (Claude, de Anthropic) para generar el **borrador inicial** del código y la documentación, y OpenCode para revisarlo. El equipo revisó, ejecutó, validó y completó ese borrador. Detalle en [docs/uso_ia_validacion.md](docs/uso_ia_validacion.md).

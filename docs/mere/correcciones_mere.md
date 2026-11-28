@@ -1,7 +1,7 @@
 # Correcciones al MERE y al modelo relacional (Fase 1 → Fase 2)
 
 > El MERE corregido está en `docs/mere/MERE_corregido.png` (fuente editable: `MERE_corregido.dot`). El modelo de Fase 1 está en `docs/fase1/`.
-> **Pendiente:** si el docente entregó observaciones de Fase 1, agregarlas en `docs/fase1/observaciones_docente.md` y contrastarlas con esta lista. Las correcciones siguientes se derivan de los requisitos de Fase 2 (R1–R12 y PMV), no de observaciones recibidas.
+> Las correcciones resultan de revisar el modelo de Fase 1 frente al caso y a lo que exigen R1–R12 y el PMV (sección 3 del informe).
 
 ## Resumen
 

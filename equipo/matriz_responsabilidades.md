@@ -1,34 +1,33 @@
 # Matriz de responsabilidades · Grupo 1 · Caso 1
 
-> **PROPUESTA PROVISIONAL — el equipo debe confirmarla antes de implementar** (sección 14 del PDF).
-> Criterios: cada integrante es responsable principal en actividades de más de una etapa; carga equilibrada (3 responsabilidades principales cada uno); las cuatro funcionalidades del PMV tienen responsables distintos (Matias, Gaspar, Esteban, Francisca); nadie concentra la implementación técnica. Las asignaciones parten de los roles de Fase 1.
+Cada entregable tiene un responsable principal. La columna «Colabora» registra solo el apoyo que consta en las bitácoras individuales (documento *Bitácoras individuales · Fase 2*). Es la misma matriz de la sección 10 del informe.
 
-| Etapa / actividad | Responsable principal | Integrantes que colaboran | Evidencia esperada |
+| Etapa / actividad | Responsable principal | Colabora | Evidencia en el repositorio |
 |---|---|---|---|
-| Revisión y corrección del MERE | Carlos Vasconcellos | Matias Lagos, Gaspar Galaz | MERE corregido (ERDPlus) y `docs/mere/correcciones_mere.md` |
-| Modelo relacional final | Gaspar Galaz | Carlos Vasconcellos | Modelo Workbench validado (`.mwb` y PNG) |
-| Implementación DDL | Gaspar Galaz | Esteban Gonzales | `sql/01_estructura.sql` y pruebas negativas |
-| Poblamiento y calidad de datos | Esteban Gonzales | Francisca Perez | `scripts/generar_datos.py`, `sql/02_datos.sql`, conteos |
-| Requerimientos R1-R3 | Matias Lagos | Francisca Perez | SQL, capturas Workbench e interpretación |
-| Requerimientos R4-R6 | Francisca Perez | Matias Lagos | SQL, capturas Workbench e interpretación |
-| Requerimientos R7-R9 | Carlos Vasconcellos | Gaspar Galaz | SQL, capturas Workbench e interpretación |
-| Requerimientos R10-R12 | Esteban Gonzales | Carlos Vasconcellos | SQL, capturas Workbench e interpretación |
-| Formulario transaccional PMV | Matias Lagos | Esteban Gonzales | Funcionalidad integrada y prueba |
-| CRUD PMV | Gaspar Galaz | Francisca Perez | Funcionalidad integrada y prueba |
-| Usuarios y roles | Esteban Gonzales | Carlos Vasconcellos | Funcionalidad integrada y prueba |
-| Dashboard | Francisca Perez | Matias Lagos | 4 visualizaciones integradas |
-| Integración y pruebas del PMV | Carlos Vasconcellos | Todos | PMV completo funcionando; `pytest` |
-| Docker y despliegue | Matias Lagos | Gaspar Galaz | Contenedores e instrucciones (README) |
-| Integración del informe | Francisca Perez | Todos | Informe final y evidencias |
+| Revisión y corrección del MERE y de las reglas de negocio | Carlos Vasconcellos | Matias Lagos, Gaspar Galaz, Esteban Gonzales, Francisca Perez | `docs/mere/correcciones_mere.md`, `docs/mere/MERE_corregido.png` |
+| Modelo relacional final | Gaspar Galaz | — | `docs/workbench/modelo_relacional_fase2.png` |
+| Implementación DDL y triggers | Gaspar Galaz | Carlos Vasconcellos (triggers) | `sql/01_estructura.sql` |
+| Poblamiento y calidad de datos | Esteban Gonzales | Francisca Perez (revisión de conteos) | `scripts/generar_datos.py`, `sql/02_datos.sql`, bloque A de `sql/05_pruebas.sql` |
+| Requerimientos R1–R3 | Matias Lagos | — | `sql/03_vistas.sql`, `sql/04_procedimientos.sql` |
+| Requerimientos R4–R6 | Francisca Perez | — | `sql/03_vistas.sql`, `sql/04_procedimientos.sql` |
+| Requerimientos R7–R9 | Carlos Vasconcellos | — | `sql/03_vistas.sql`, `sql/04_procedimientos.sql` |
+| Requerimientos R10–R12 | Esteban Gonzales | — | `sql/04_procedimientos.sql` |
+| PMV: formulario transaccional | Matias Lagos | — | `app/negocio.py` (`inscribir_visitante`, `registrar_asistencia`), página Inscripciones |
+| PMV: CRUD de parques y especies | Gaspar Galaz | — | `app/negocio.py` (CRUD), página Parques y especies |
+| PMV: usuarios y roles | Esteban Gonzales | Carlos Vasconcellos (revisión de los 3 roles) | `app/seguridad.py`, página Usuarios |
+| PMV: dashboard | Francisca Perez | — | `app/negocio.py` (`dash_*`), página Indicadores |
+| Repositorio y entorno Codespace | Matias Lagos | — | `.devcontainer/` |
+| Integración, script integral y pruebas (pytest) | Carlos Vasconcellos | Esteban Gonzales (`sql/00_integral.sql`) | `tests/test_negocio.py`, `sql/00_integral.sql` |
+| Docker y despliegue | Matias Lagos | Gaspar Galaz (puerto 3307, README) | `Dockerfile`, `docker-compose.yml`, `README.md` |
+| Informe y evidencias | Francisca Perez | Matias Lagos (capturas), Esteban Gonzales (interpretaciones R10–R12) | Informe Fase 2, `docs/evidencias/` |
+| Presentación y defensa | Francisca Perez | Todos | Presentación Fase 2, `docs/defensa.md` |
 
 ## Resumen por integrante
 
-| Integrante | Responsabilidades principales | Etapas |
-|---|---|---|
-| Carlos Vasconcellos | MERE · R7-R9 · Integración y pruebas PMV | Modelamiento, SQL, PMV |
-| Matias Lagos | R1-R3 · Formulario transaccional · Docker | SQL, PMV, Despliegue |
-| Esteban Gonzales | Poblamiento · R10-R12 · Usuarios y roles | Datos, SQL, PMV |
-| Gaspar Galaz | Modelo relacional · DDL · CRUD | Modelamiento, Implementación, PMV |
-| Francisca Perez | R4-R6 · Dashboard · Informe | SQL, PMV, Documentación |
-
-> Si el equipo ya no tiene cinco integrantes, la regla «cada funcionalidad del PMV con un responsable distinto» no podría cumplirse: hay que consultarlo al docente antes de reasignar, sin inventar una excepción.
+| Integrante | Responsable principal de | Colabora en | Horas |
+|---|---|---|---|
+| Carlos Vasconcellos | Corrección del MERE · R7–R9 · integración y pruebas | DDL (triggers), usuarios y roles | 23 |
+| Matias Lagos | R1–R3 · formulario transaccional · repositorio y Codespace · Docker | MERE, informe (capturas) | 25 |
+| Esteban Gonzales | Poblamiento · R10–R12 · usuarios y roles | MERE, script integral, informe | 24 |
+| Gaspar Galaz | Modelo relacional · DDL · CRUD | MERE, Docker | 22 |
+| Francisca Perez | R4–R6 · dashboard · informe · presentación | MERE (reglas), poblamiento (revisión) | 25 |

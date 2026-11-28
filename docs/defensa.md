@@ -1,6 +1,6 @@
 # Guion de defensa · 10 min de presentación + 5 min de preguntas
 
-Presentación: `[PENDIENTE: docs/presentacion_defensa.pptx — diapositivas de la disertación]`. Todos los integrantes exponen; cada uno presenta lo que lideró según la matriz y debe poder responder sobre **cualquier** parte.
+Presentación: *Presentación Fase 2* (entregada en Canvas). Todos los integrantes exponen; cada uno presenta lo que lideró según la matriz y debe poder responder sobre **cualquier** parte.
 
 | Min | Diapositiva | Expone | Qué mostrar |
 |---|---|---|---|

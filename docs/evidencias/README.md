@@ -2,7 +2,7 @@
 
 Todas se obtuvieron ejecutando el proyecto real (MySQL 8.0.46, Python 3.12, Streamlit 1.67) sobre la base construida con `sql/00_integral.sql`. Las operaciones de prueba (inscripción y desactivación de un parque) se revirtieron después de capturarlas.
 
-> **No son capturas de MySQL Workbench.** El PDF exige capturas de Workbench (secciones 5 y 7): debe tomarlas el equipo en su PC (ver `docs/workbench/instrucciones_workbench.md`). Las de phpMyAdmin se tomaron solo como apoyo durante la validación; phpMyAdmin no forma parte de este repositorio.
+> **No son capturas de MySQL Workbench.** El PDF exige capturas de Workbench (secciones 5 y 7): debe tomarlas el equipo en su PC (ver `docs/workbench/instrucciones_workbench.md`). phpMyAdmin se incluye en `docker-compose.yml` solo como apoyo opcional para revisar la base; el PMV no depende de él.
 
 ## Terminal (texto)
 
